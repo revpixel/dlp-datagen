@@ -1,6 +1,6 @@
 {
 	"name": "dlp-datagen-extension",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"private": true,
 	"type": "module",
 	"description": "DLP Data Generator for Chrome: synthetic test data for DLP and security-control validation, in the side panel.",

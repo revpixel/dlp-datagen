@@ -6,7 +6,7 @@ A Chrome extension that keeps the [DLP Test Data Generator](https://dlp.cyberdyn
 
 It runs the same generator as the web app and API, bundled into the extension. Everything is generated locally, works offline, and nothing is sent anywhere.
 
-> Version 0.1.0. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/dlp-data-generator/obpnoonfegdaofbaeokfiklcckdmpgnm), or [load it unpacked](#load-the-unpacked-extension) to run a local build.
+> Version 0.1.1. Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/dlp-data-generator/obpnoonfegdaofbaeokfiklcckdmpgnm), or [load it unpacked](#load-the-unpacked-extension) to run a local build.
 
 ## What it does
 

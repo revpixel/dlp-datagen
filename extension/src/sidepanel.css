@@ -8,7 +8,7 @@
 	--bg-grid: rgba(148, 163, 255, 0.05);
 	--glow-a: rgba(56, 189, 248, 0.14);
 	--glow-b: rgba(139, 92, 246, 0.16);
-	--surface: rgba(19, 24, 42, 0.86);
+	--surface: #121728; /* solid: the panel grid must not show through */
 	--surface-2: #1a2138;
 	--surface-3: #212a46;
 	--text: #e8ebfa;
@@ -137,7 +137,7 @@ h3 {
 	border: 1px solid var(--border);
 	border-radius: 999px;
 	padding: 6px 9px;
-	background: rgba(10, 14, 26, 0.6);
+	background: var(--bg);
 }
 .full-link:hover {
 	color: var(--text);
@@ -156,7 +156,7 @@ h3 {
 	padding: 4px;
 	border: 1px solid var(--border);
 	border-radius: 11px;
-	background: rgba(12, 16, 30, 0.92);
+	background: #0c101e;
 	backdrop-filter: blur(8px);
 }
 .tabs [role="tab"] {
