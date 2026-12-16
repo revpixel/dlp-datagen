@@ -214,13 +214,18 @@ svg { flex: none; }
 	70% { box-shadow: 0 0 0 8px transparent; }
 	100% { box-shadow: 0 0 0 0 transparent; }
 }
+/* Icon, then name, as on the other Cyberdyne project pages. */
 h1 {
-	margin: 0 0 16px;
-	font-size: clamp(2.2rem, 5.4vw, 3.9rem);
-	line-height: 1.04;
-	letter-spacing: -0.035em;
-	font-weight: 700;
+	display: flex;
+	align-items: center;
+	gap: clamp(10px, 1.8vw, 18px);
+	margin: 0 0 14px;
+	font: 700 clamp(1.5rem, 7.4vw, 3.9rem)/1.1 var(--font-mono);
+	letter-spacing: -0.04em;
+	word-spacing: -0.22em;
 }
+.app-icon { width: 0.95em; height: 0.95em; flex: none; border-radius: 22%; }
+.tagline { margin: 0 0 12px; font-size: clamp(1.2rem, 3vw, 1.6rem); font-weight: 700; line-height: 1.25; letter-spacing: -0.015em; }
 .grad-text {
 	background: linear-gradient(100deg, var(--grad-a), var(--grad-b));
 	-webkit-background-clip: text;
