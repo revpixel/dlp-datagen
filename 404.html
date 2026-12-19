@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Not found · DLP Data Generator</title>
+		<meta name="description" content="Page not found." />
+		<meta name="theme-color" content="#0a0e1a" />
+		<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+		<script>
+			// Apply a saved theme before first paint to avoid a flash.
+			try {
+				const t = localStorage.getItem("dlp-datagen:theme");
+				if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+			} catch {}
+		</script>
+		<link rel="stylesheet" href="/src/web/fonts.css" />
+		<link rel="stylesheet" href="/src/web/style.css" />
+	</head>
+	<body>
+		<div class="backdrop" aria-hidden="true"></div>
+
+		<header class="nav">
+			<div class="wrap nav-inner">
+				<div class="brand">
+					<a class="home" href="https://cyberdynenetwork.com/" aria-label="Cyberdyne Network home">
+						<svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+							<defs>
+								<linearGradient id="mk" x1="0" y1="0" x2="1" y2="1">
+									<stop offset="0" stop-color="#38bdf8" />
+									<stop offset="1" stop-color="#a78bfa" />
+								</linearGradient>
+							</defs>
+							<path d="M16 2.5l11.7 6.75v13.5L16 29.5 4.3 22.75V9.25z" fill="none" stroke="url(#mk)" stroke-width="2" stroke-linejoin="round" />
+							<circle cx="16" cy="16" r="3.2" fill="url(#mk)" />
+							<path d="M16 12.8V7M18.8 17.6l5 2.9M13.2 17.6l-5 2.9" stroke="url(#mk)" stroke-width="1.8" stroke-linecap="round" />
+						</svg>
+					</a>
+					<nav class="crumbs" aria-label="Breadcrumb">
+						<a class="root" href="https://cyberdynenetwork.com/">cyberdynenetwork.com</a><span class="sep root">/</span><span>systems</span><span class="sep">/</span><a href="/">dlp</a><span class="sep">/</span><span class="here" aria-current="page">404</span>
+					</nav>
+				</div>
+				<nav class="nav-links" aria-label="Site">
+					<a href="/#api">API</a>
+					<a href="https://github.com/revpixel/dlp-datagen">GitHub</a>
+				</nav>
+			</div>
+		</header>
+
+		<main class="wrap">
+			<section class="notfound">
+				<div>
+					<p class="eyebrow"><span class="path">/</span>404</p>
+					<h1><span>Nothing here.</span></h1>
+					<p class="desc">That page doesn't exist. Try the <a class="inline" href="/">generator</a> or the <a class="inline" href="/#api">API docs</a>.</p>
+					<p class="stamp">ERROR 404 // <a href="https://cyberdynenetwork.com/root-cause">ROOT CAUSE</a>: UNKNOWN</p>
+				</div>
+				<img class="insignia" src="/insignia.svg" alt="" width="214" height="220" />
+			</section>
+		</main>
+
+		<footer class="foot">
+			<nav class="foot-links" aria-label="Footer">
+				<a href="https://cyberdynenetwork.com/">Cyberdyne Network</a>
+				<a href="https://github.com/revpixel/dlp-datagen">Source repository</a>
+				<a href="https://github.com/revpixel/dlp-datagen/issues">Issues</a>
+			</nav>
+			<p>
+				Every value is synthetic: valid-mode values pass real checks, and secrets can trip scanners and push protection, but none is real
+				or works. MIT licence.
+			</p>
+		</footer>
+
+	</body>
+</html>
