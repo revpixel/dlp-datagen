@@ -151,10 +151,8 @@ svg { flex: none; }
 	position: sticky;
 	top: 0;
 	z-index: 10;
-	backdrop-filter: saturate(1.4) blur(14px);
-	-webkit-backdrop-filter: saturate(1.4) blur(14px);
-	background: color-mix(in srgb, var(--bg) 70%, transparent);
-	border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
+	background: var(--bg); /* solid: the page must not show through */
+	border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, var(--bg));
 }
 .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 60px; }
 /* Cyberdyne Network breadcrumb, shared with cyberdynenetwork.com and pwsh. */
